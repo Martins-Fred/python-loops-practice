@@ -25,4 +25,8 @@ Replace `filename.py` with the program you want to run.
 
 ## Purpose
 
+<<<<<<< HEAD
 These programs are part of my Python learning. Each one is kept short and focused so it is easy to read and understand.
+=======
+These programs are part of my Python learning. Each one is kept short and focused so it is easy to read and understand.
+>>>>>>> 92da626 (adding remmaining python files)
